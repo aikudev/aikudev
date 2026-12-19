@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 52" width="840" height="52" role="img" aria-label="aikudev footer">
-  <rect x="0.75" y="0.75" width="838.5" height="50.5" rx="14" fill="#0d0d11" stroke="#272730" stroke-width="1.5"/>
-  <circle cx="30" cy="26" r="4" fill="#ef4444">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="48" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="600" fill="#e4e4e7" letter-spacing="0.04em">$aiku</text>
-  <text x="810" y="30" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#a1a1aa" letter-spacing="0.03em">github.com/aikudev  ·  t.me/aikuadm</text>
-</svg>
