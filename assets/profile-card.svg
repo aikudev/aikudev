@@ -30,13 +30,6 @@
       <tspan fill="#ffffff">AIKU</tspan><tspan fill="#ef4444" dx="12">DEV</tspan>
     </text>
 
-    <rect x="320" y="162" width="200" height="4.5" rx="2.25" fill="#262630"/>
-    <g clip-path="url(#heroRailClip)">
-      <rect x="320" y="162" width="72" height="4.5" rx="2.25" fill="#ef4444">
-        <animate attributeName="x" values="248;520;248" dur="4.2s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-
     <!-- Animated section divider -->
     <rect x="48" y="222" width="744" height="2" rx="1" fill="#24242e"/>
     <g clip-path="url(#divRailClip)">
